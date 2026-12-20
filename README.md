@@ -4,36 +4,35 @@
 
 
 
-# 👋 Hi, I'm Mustapha El Ghazzal
+#   I'm Mustapha El Ghazzal
 
-🎓 I'm pursuing a **Licence in ADIA** at the **Centre d’excellence of the Faculté des Sciences d’Agadir (FSA), Université Ibn Zohr**.
-💡 Passionate about **software development, design, and machine learning**.
-🚀 I love building smart and creative full-stack projects that solve real problems.
+ I'm pursuing a **Licence in ADIA** at the **Centre d’excellence of the Faculté des Sciences d’Agadir (FSA), Université Ibn Zohr**.
+Passionate about **software development, design, and machine learning**.
+I love building smart and creative full-stack projects that solve real problems.
 
 ---
 
-### 🧠 About Me
+###  About Me
 
-* 🌱 Currently learning **Machine Learning** and **Data Science**
-* 💻 Developing web apps using **PHP**, **JavaScript**, and **Python**
-* 🧩 Exploring **AI frameworks** like TensorFlow and Scikit-learn
-* 🎨 Interested in **UI/UX Design** and creating smooth user experiences
-* 🎮 Hobbies: **Drawing** & **Gaming**
+*  Currently learning **Machine Learning** and **Data Science**
+*  Developing web apps using **PHP**, **JavaScript**, and **Python**
+* Exploring **AI frameworks** like TensorFlow and Scikit-learn
+*  Interested in **UI/UX Design** and creating smooth user experiences
 
 ---
 
 ### 💼 Featured Projects
 
-* 👓 **VTON 3D — Real-Time Virtual Try-On** – A mobile app that lets users try on 3D glasses through their camera using AR face tracking. Built with Flutter, Lens Studio and Snap Camera Kit, Django REST Framework, and Supabase/PostgreSQL.
-* 🍎 **OrchaScan** – An internship project that reconstructs apple trees in 3D from photos, counts visible apples, and uses image classification to assess disease and ripeness. Built with Next.js, React Three Fiber, FastAPI, PyTorch, and the Tripo AI API.
-* 🚗 **AutoLoc** – Full-stack car rental platform
-* 🍔 **Fast Food Store** – Online food ordering app
-* 💻 **Portfolio Website** – Showcasing my work and skills
-* 🕹️ **Gaming Store** – Web shop for digital games
+*  **VTON 3D — Real-Time Virtual Try-On** – A mobile app that lets users try on 3D glasses through their camera using AR face tracking. Built with Flutter, Lens Studio and Snap Camera Kit, Django REST Framework, and Supabase/PostgreSQL.
+*  **OrchaScan** – An internship project that reconstructs apple trees in 3D from photos, counts visible apples, and uses image classification to assess disease and ripeness. Built with Next.js, React Three Fiber, FastAPI, PyTorch, and the Tripo AI API.
+*  **AutoLoc** – Full-stack car rental platform
+*  **Fast Food Store** – Online food ordering app
+* **Portfolio Website** – Showcasing my work and skills
+*  **Gaming Store** – Web shop for digital games
 
 ---
 
-### 🧰 Skills & Tools
+###  Skills & Tools
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=306998" alt="Python">
