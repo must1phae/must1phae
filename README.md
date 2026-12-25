@@ -1,41 +1,24 @@
-<!-- 🟥 Banner -->
+![Mustapha El Ghazzal](https://capsule-render.vercel.app/api?type=waving&color=0:1a103d,50:6d28d9,100:0891b2&height=190&section=header&text=Mustapha%20El%20Ghazzal&fontSize=38&fontColor=ffffff&fontAlignY=38)
 
-<!-- 🟥 Banner -->
+**Computer Engineering Student · AI & Machine Learning · Web & Mobile · AR**
 
+## 👋 About me
+I'm a computer engineering student pursuing a Licence in ADIA at the Centre d'excellence, Faculté des Sciences d'Agadir, Université Ibn Zohr. I enjoy bringing ideas to life through software, design and machine learning. I'm currently learning more about machine learning and data science, building web and mobile applications, and exploring intuitive UI/UX.
 
+## 🚀 Selected projects
+| Project | What I built |
+| --- | --- |
+| **VTON 3D** | A mobile app for trying on 3D glasses with camera-based AR face tracking. Built with Flutter, Lens Studio, Snap Camera Kit, Django REST Framework and Supabase. |
+| **OrchaScan** | An internship project reconstructing apple trees in 3D from photos, counting visible fruit and classifying images for disease and ripeness. Built with Next.js, React Three Fiber, FastAPI, PyTorch and Tripo AI. |
+| [**AI Instagram Agent**](https://github.com/must1phae/AI-AGENTS) | A Python project that generates captions with Gemini and publishes images through the Instagram Graph API. |
+| [**MedSummarizer**](https://github.com/must1phae/MedSummarizer) | An AI-powered pre-consultation assistant using Mistral AI. |
+| [**VTON (Unity)**](https://github.com/must1phae/VTON) | A Unity experiment exploring virtual try-on. |
+| [**AutoLoc**](https://github.com/must1phae/autoloc) | A full-stack rental platform. |
+| **Fast Food Store** | An online food-ordering application. |
+| **Gaming Store** | A web shop for digital games. |
+| **Portfolio** | A personal website showcasing my work and skills. |
 
-#   I'm Mustapha El Ghazzal
-
- I'm pursuing a **Licence in ADIA** at the **Centre d’excellence of the Faculté des Sciences d’Agadir (FSA), Université Ibn Zohr**.
-Passionate about **software development, design, and machine learning**.
-I love building smart and creative full-stack projects that solve real problems.
-
----
-
-###  About Me
-
-*  Currently learning **Machine Learning** and **Data Science**
-*  Developing web apps using **PHP**, **JavaScript**, and **Python**
-* Exploring **AI frameworks** like TensorFlow and Scikit-learn
-*  Interested in **UI/UX Design** and creating smooth user experiences
-
----
-
-### 💼 Featured Projects
-
-*  **VTON 3D — Real-Time Virtual Try-On** – A mobile app that lets users try on 3D glasses through their camera using AR face tracking. Built with Flutter, Lens Studio and Snap Camera Kit, Django REST Framework, and Supabase/PostgreSQL.
-*  **OrchaScan** – An internship project that reconstructs apple trees in 3D from photos, counts visible apples, and uses image classification to assess disease and ripeness. Built with Next.js, React Three Fiber, FastAPI, PyTorch, and the Tripo AI API.
-*  **AutoLoc** – Full-stack car rental platform
-*  **Fast Food Store** – Online food ordering app
-* **Portfolio Website** – Showcasing my work and skills
-*  **Gaming Store** – Web shop for digital games
-* **[AI Instagram Agent](https://github.com/must1phae/AI-AGENTS)** — Python project for generating captions with Gemini and publishing images through the Instagram Graph API.
-* **[MedSummarizer](https://github.com/must1phae/MedSummarizer)** — An AI-powered medical pre-consultation assistant using Mistral AI.
-* **[VTON (Unity experiment)](https://github.com/must1phae/VTON)** — A virtual try-on project with MediaPipe integration.
-
----
-
-###  Skills & Tools
+## 🛠️ Skills & tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,c,cpp,cs,php,js,ts,dart,html,css,flutter,react,nextjs,django,fastapi,postgres,supabase,pytorch,tensorflow,git,github&perline=11" alt="Python, Java, C, C++, C#, PHP, JavaScript, TypeScript, Dart, HTML, CSS, Flutter, React, Next.js, Django, FastAPI, PostgreSQL, Supabase, PyTorch, TensorFlow, Git and GitHub">
