@@ -29,19 +29,16 @@ I love building smart and creative full-stack projects that solve real problems.
 *  **Fast Food Store** – Online food ordering app
 * **Portfolio Website** – Showcasing my work and skills
 *  **Gaming Store** – Web shop for digital games
+* **[AI Instagram Agent](https://github.com/must1phae/AI-AGENTS)** — Python project for generating captions with Gemini and publishing images through the Instagram Graph API.
+* **[MedSummarizer](https://github.com/must1phae/MedSummarizer)** — An AI-powered medical pre-consultation assistant using Mistral AI.
+* **[VTON (Unity experiment)](https://github.com/must1phae/VTON)** — A virtual try-on project with MediaPipe integration.
 
 ---
 
 ###  Skills & Tools
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=306998" alt="Python">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,cs,php,js,ts,dart,html,css,flutter,react,nextjs,django,fastapi,postgres,supabase,pytorch,tensorflow,git,github&perline=11" alt="Python, Java, C, C++, C#, PHP, JavaScript, TypeScript, Dart, HTML, CSS, Flutter, React, Next.js, Django, FastAPI, PostgreSQL, Supabase, PyTorch, TensorFlow, Git and GitHub">
 </p>
 
 * **Mobile and web development** — Flutter, Dart, TypeScript, Next.js, React, Three.js, React Three Fiber
@@ -49,6 +46,7 @@ I love building smart and creative full-stack projects that solve real problems.
 * **Machine learning and data analysis** — PyTorch, ResNet-18, NumPy, scikit-learn, DBSCAN
 * **Augmented reality and 3D** — Lens Studio, Snap Camera Kit, face tracking, Tripo AI, Trimesh
 * **Version control** — Git and GitHub
+* **Languages** — Python, Java, C, C++, C#, PHP, JavaScript, TypeScript, Dart, HTML and CSS.
 
 ---
 
