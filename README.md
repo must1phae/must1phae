@@ -1,75 +1,35 @@
-![Mustapha El Ghazzal](https://capsule-render.vercel.app/api?type=waving&color=0:1a103d,50:6d28d9,100:0891b2&height=190&section=header&text=Mustapha%20El%20Ghazzal&fontSize=38&fontColor=ffffff&fontAlignY=38)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mustapha-dark.svg">
+  <img src="assets/mustapha-light.svg" width="100%" alt="Mustapha El Ghazzal · Computer vision, web and mobile development · Agadir, Morocco">
+</picture>
 
-**Computer Engineering Student · AI & Machine Learning · Web & Mobile · AR**
+# Computer vision for everyday tasks
 
-## 👋 About me
-I'm a computer engineering student pursuing a Licence in ADIA at the Centre d'excellence, Faculté des Sciences d'Agadir, Université Ibn Zohr. I enjoy bringing ideas to life through software, design and machine learning. I'm currently learning more about machine learning and data science, building web and mobile applications, and exploring intuitive UI/UX.
+I’m Mustapha, an AI and data analytics student at Ibn Zohr University in Agadir, Morocco. I build web and mobile apps. My computer vision projects range from tracking faces for virtual eyewear to counting apples in photos.
 
-## 🚀 Selected projects
-| Project | What I built |
-| --- | --- |
-| **VTON 3D** | A mobile app for trying on 3D glasses with camera-based AR face tracking. Built with Flutter, Lens Studio, Snap Camera Kit, Django REST Framework and Supabase. |
-| **OrchaScan** | An internship project reconstructing apple trees in 3D from photos, counting visible fruit and classifying images for disease and ripeness. Built with Next.js, React Three Fiber, FastAPI, PyTorch and Tripo AI. |
-| [**AI Instagram Agent**](https://github.com/must1phae/AI-AGENTS) | A Python project that generates captions with Gemini and publishes images through the Instagram Graph API. |
-| [**MedSummarizer**](https://github.com/must1phae/MedSummarizer) | An AI-powered pre-consultation assistant using Mistral AI. |
-| [**VTON (Unity)**](https://github.com/must1phae/VTON) | A Unity experiment exploring virtual try-on. |
-| [**AutoLoc**](https://github.com/must1phae/autoloc) | A full-stack rental platform. |
-| **Fast Food Store** | An online food-ordering application. |
-| **Gaming Store** | A web shop for digital games. |
-| **Portfolio** | A personal website showcasing my work and skills. |
+**I’m looking for an internship and available for freelance projects.**
 
-## 🛠️ Skills & tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,cs,php,js,ts,dart,html,css,flutter,react,nextjs,django,fastapi,postgres,supabase,pytorch,tensorflow,git,github&perline=11" alt="Python, Java, C, C++, C#, PHP, JavaScript, TypeScript, Dart, HTML, CSS, Flutter, React, Next.js, Django, FastAPI, PostgreSQL, Supabase, PyTorch, TensorFlow, Git and GitHub">
+<p>
+  <a href="https://mustapha-el-ghazzal.vercel.app/#contact"><img src="assets/contact.svg" height="32" alt="Contact me"></a>
+  <a href="https://mustapha-el-ghazzal.vercel.app/"><img src="assets/portfolio.svg" height="32" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mustaphaelghazzal/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn"></a>
 </p>
 
-* **Mobile and web development** — Flutter, Dart, TypeScript, Next.js, React, Three.js, React Three Fiber
-* **APIs and databases** — Django REST Framework, FastAPI, Supabase, PostgreSQL
-* **Machine learning and data analysis** — PyTorch, ResNet-18, NumPy, scikit-learn, DBSCAN
-* **Augmented reality and 3D** — Lens Studio, Snap Camera Kit, face tracking, Tripo AI, Trimesh
-* **Version control** — Git and GitHub
-* **Languages** — Python, Java, C, C++, C#, PHP, JavaScript, TypeScript, Dart, HTML and CSS.
+## Selected projects
 
----
+<a href="https://github.com/mahdirizkou/VTON_3D-Flutter"><img src="assets/vton.svg" width="100%" alt="VTON 3D — Flutter screens for browsing glasses and creating a 3D frame from photos"></a>
 
-### 🎖️ Badges
+[**VTON 3D**](https://github.com/mahdirizkou/VTON_3D-Flutter) · Final-year project, team of three
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Student-%F0%9F%A4%96-blueviolet?style=for-the-badge" alt="AI Student">
-  <img src="https://img.shields.io/badge/Open%20Source-%E2%9C%A8-brightgreen?style=for-the-badge" alt="Open Source">
-  <img src="https://img.shields.io/badge/Code%20Lover-%E2%9D%A4-red?style=for-the-badge" alt="Code Lover">
+How do you keep virtual glasses in place when someone turns their head? I prototyped and compared face-tracking methods for our Flutter app using Lens Studio and Snap Camera Kit.
+
+<p>
+  <img src="assets/orchascan.svg" width="49%" alt="OrchaScan — illustration of an apple tree as a 3D point cloud">
+  <a href="https://github.com/must1phae/autoloc"><img src="assets/autoloc.svg" width="49%" alt="AutoLoc — car rental website"></a>
 </p>
 
----
+**OrchaScan** · For my internship, I worked on 3D reconstructions of apple trees from photos and on counting visible apples.
 
-### 📊 GitHub Stats
+[**AutoLoc**](https://github.com/must1phae/autoloc) · I connected a car rental agency’s booking calendar to its dashboard so staff could manage reservations and check which cars were available. I built this during my web development internship.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=must1phae&show_icons=true&theme=tokyonight" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=must1phae&layout=compact&theme=tokyonight" alt="Top Langs">
-</p>
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=must1phae" alt="visitors">
-</p>
-
----
-
-### 🔗 Connect with Me
-
-<p align="center">
-  <a href="https://mustapha-portfolio-tau.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://instagram.com/mustapha_el_gh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-</p>
-
----
-
-### 🎮 GitHub Contribution Breakout
-
-![Breakout contribution graph](./breakout-contributions.svg)
-
----
-
-✨ *“Code, learn, and create something meaningful every day.”* ✨
+**Tools I use** · Python, PyTorch, FastAPI, Flutter, Snap Camera Kit, JavaScript, PHP and MySQL.
